@@ -1,4 +1,4 @@
-# CosmWasm Artifact Upload (Passage testnet)
+# CosmWasm Artifact Upload 
 
 Script and guide to **build, optimize, and upload** CosmWasm contracts (`.wasm`) to a network (e.g. `passage-2-testnet`).  
 It automatically handles **minimum fees**, **`code_id` extraction**, and **confirmation wait**.
